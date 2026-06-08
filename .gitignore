@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+
+# Local challenge extraction and large released data files.
+challenge_raw/
+data/candidates.jsonl
+data/candidates.jsonl.gz
